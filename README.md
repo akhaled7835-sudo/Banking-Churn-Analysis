@@ -1,39 +1,41 @@
 # Banking Churn Analysis Dashboard (End-to-End) 🏦
 
-مشروع تحليل بيانات متكامل (End-to-End) لدراسة **تسرب عملاء البنوك (Customer Churn)** واكتشاف أسبابه باستخدام **Excel وPython وSQL وPower BI**.
+An end-to-end data analysis project designed to investigate **bank customer churn**, uncover the main drivers behind customer attrition, and provide actionable business insights using **Excel, Python, SQL, and Power BI**.
 
 ![Banking Churn Dashboard](Final%20Dashboard%20Of%20Bank.png)
 
-## 🎯 المشكلة (Business Problem)
-تواجه البنوك خسارة مستمرة في العملاء (Customer Churn) دون معرفة الأسباب الدقيقة وراء ذلك، مما يؤثر مباشرة على حجم المعاملات والحدود الائتمانية. الهدف من المشروع هو الإجابة على: من هم العملاء الأكثر عرضة للمغادرة؟ وما علاقة ذلك بشريحة الدخل، ونوع البطاقة، والحالة الاجتماعية؟
+## 🎯 Business Problem
+Banks continuously lose customers (Customer Churn) without clearly understanding the root causes, which directly impacts transaction volume and total credit limits. The main objective of this project is to answer:
+* Who are the customers most likely to leave?
+* How does churn correlate with income range, card type, and marital status?
 
-## 🛠️ الأدوات وخطوات التنفيذ (Tech Stack & Workflow)
-1. **Excel:** تجميع واستكشاف البيانات الأولية.
-2. **Python (`Final Project.ipynb`):** تنظيف البيانات ومعالجة القيم المفقودة والأخطاء لضمان دقتها.
-3. **SQL (`Final Project Bank.sql`):** تخزين البيانات النظيفة في قاعدة بيانات منظمة لسهولة الاسترجاع والتحليل.
-4. **Power BI (`Bank Final.pbix`):** سحب البيانات من SQL وبناء لوحة تحكم تفاعلية تضم:
-   * **كروت مؤشرات الأداء (KPI Cards):** إجمالي العملاء (**10.13K**)، العملاء الحاليين (**8,500**)، إجمالي المعاملات (**45M**)، وإجمالي الحد الائتماني (**88.40M**).
-   * **فلاتر تفاعلية (Slicers):** للتصفية حسب حالة العميل (**Churn Status**)، شريحة الدخل (**Income Range**)، نوع البطاقة (**Card Type**)، النوع (**Gender**)، والمستوى التعليمي (**Education Level**).
-   * **رسوم بيانية تحليلية:** تسرب العملاء حسب الدخل، التوزيع حسب نوع البطاقة، متوسط الحد الائتماني لكل بطاقة، ومعدل التسرب حسب البطاقة والحالة الاجتماعية.
+## 🛠️ Tech Stack & Workflow
+1. **Excel:** Initial data collection and exploratory review.
+2. **Python (`Final Project.ipynb`):** Data cleaning, handling missing values, and fixing inconsistencies to ensure high data quality.
+3. **SQL (`Final Project Bank.sql`):** Storing the cleaned dataset in a structured relational database for reliable querying and analysis.
+4. **Power BI (`Bank Final.pbix`):** Connecting directly to SQL to build an interactive dashboard featuring:
+   * **KPI Cards:** Tracking Total Customers (**10.13K**), Existing Customers (**8,500**), Total Transaction Amount (**45M**), and Total Credit Limit (**88.40M**).
+   * **Interactive Slicers:** Filtering by Churn Status, Income Range, Card Type, Gender, and Education Level.
+   * **Analytical Visuals:** Churn by Income Range, Customer Distribution by Card Type, Average Credit Limit by Card Type, and Churn by Card Type & Marital Status.
 
-## 💡 أهم النتائج (Key Insights)
-* **بطاقة Blue** هي الأكثر استخداماً بنسبة **93.18%** (**9.44K** عميل)، وهي أيضاً الأعلى في عدد العملاء المغادرين (**1.5K** عميل)، مع امتلاكها أقل متوسط حد ائتماني (**7K** مقارنة بـ **30K** لبطاقة Platinum).
-* الشريحة الأكبر من العملاء المغادرين هم أصحاب الدخل **الأقل من 40K$** (حوالي **0.6K** عميل).
-* **التوصية:** تركيز حملات الاحتفاظ بالعملاء والعروض التحفيزية على حاملي بطاقة **Blue** وأصحاب الدخل الأقل من **40K$** لتقليل معدل التسرب والحفاظ على حجم المعاملات.
+## 💡 Key Insights & Recommendations
+* **Blue Card** accounts for the vast majority of customers (**93.18%** / **9.44K**) and has the highest number of churned customers (**1.5K**), while having the lowest average credit limit (**7K** compared to **30K** for Platinum).
+* Customers earning **less than $40K** represent the largest group of churned customers (approx. **0.6K**).
+* **Recommendation:** Focus retention campaigns and tailored offers on **Blue Card holders** and **customers in the <$40K income bracket** to reduce attrition and protect transaction volume.
 
-## 🖼️ خطوات العمل بالصور (Workflow Preview)
+## 🖼️ Workflow Preview
 
-### 1. تنظيف البيانات باستخدام Python
+### 1. Data Cleaning with Python
 ![Python Cleaning 1](PY1.png)
 ![Python Cleaning 2](PY2.png)
 
-### 2. تخزين البيانات في SQL
+### 2. Data Storage in SQL
 ![SQL Database 1](DB1.png)
 ![SQL Database 2](DB2.png)
 
-## 📂 محتويات المشروع
-* `Final Dashboard Of Bank.png`: صورة لوحة التحكم النهائية.
-* `Bank Final.pbix`: ملف Power BI التفاعلي.
-* `Bank_Churn_Dashboard.html`: نسخة HTML من لوحة التحكم.
-* `Final Project.ipynb`: كود Python لتنظيف وتجهيز البيانات.
-* `Final Project Bank.sql`: استعلامات SQL لإنشاء وتخزين البيانات.
+## 📂 Project Files
+* `Final Dashboard Of Bank.png`: Final dashboard screenshot.
+* `Bank Final.pbix`: Interactive Power BI dashboard file.
+* `Bank_Churn_Dashboard.html`: HTML export of the dashboard.
+* `Final Project.ipynb`: Python notebook for data cleaning and preparation.
+* `Final Project Bank.sql`: SQL scripts for database creation and queries.
